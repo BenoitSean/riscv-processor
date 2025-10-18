@@ -1,0 +1,7 @@
+#include "instruction.hpp"
+#include "instruction_i_type.hpp"
+#include "instruction_r_type.hpp"
+#include "instruction_s_type.hpp"
+#include "instruction_b_type.hpp"
+#include "instruction_u_type.hpp"
+#include "instruction_j_type.hpp"
